@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,9 +22,31 @@
     
     <script>
 
+        import { biblia } from "./biblia.js";
+
+        const urlParams = new URLSearchParams(window.location.search);
+
+        const cisloKnihy = urlParams.get('q');
+
+        const text  = "";
+
+        const kniha = biblia[cisloKnihy-1];
+
+        // kniha.forEach(kapitola => {
+        //     kapitola.forEach(vers => {
+        //         console.log(vers);
+        //         text = text + vers;
+        //     })
+        // });
+
+        
+
         const element = document.getElementById("demo");
-        element.textContent = window.location.search;
+        element.textContent = text;
 
     </script>
 </body>
 </html>
+
+
+ <span class="vers"><span class="cislo">8</span>Keď raz prišiel rad na jeho triedu a on konal kňazskú službu pred Bohom,</span>

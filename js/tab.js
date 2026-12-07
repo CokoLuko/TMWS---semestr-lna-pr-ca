@@ -1,6 +1,6 @@
 import { knihy } from "./knihy.js";
 
-console.log(knihy[15].nazov);
+// console.log(knihy[15].nazov);
 
 const BibleTab = document.querySelector("#tabulka .container");
 
@@ -98,6 +98,7 @@ for (let i = 0; i < knihy.length; i++) {
         knihyTab[i].style.cursor = "pointer";
         knihyTab[i].addEventListener("mouseover", () => {console.log("Kniha -> " + nazvy[i].textContent)})
         knihyTab[i].addEventListener("touch", () => {premiestnit(i+1)})
+        knihyTab[i].addEventListener("click", () => {premiestnit(i+1)})
     }
 
     BibleTab.appendChild(knihyTab[i]);
