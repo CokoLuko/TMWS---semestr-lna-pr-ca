@@ -119,14 +119,37 @@ header li a {
     text-decoration: none;
     border-radius: var(--zaoblenie);
     text-transform: uppercase;
+    color: var(--tercialna-farba);
 }
 
 header a.button {
+    display: block;
     background-color: var(--sekundarna-farba);
     padding: .75rem 1.5rem;
     text-decoration: none;
     border-radius: var(--zaoblenie);
     text-transform: uppercase;
+    color: var(--tercialna-farba);
+}
+
+header nav {
+    display: block;
+}
+
+#hambac {
+    display: none;
+    cursor: pointer;
+}
+
+#hambac span {
+    display: block; 
+    width: 3rem;
+    height: 0.5rem;
+    background-color: var(--tercialna-farba);
+    margin: .5rem 0;
+    border-radius: var(--zaoblenie);
+    border: none;
+    outline: none;
 }
 
 main {
@@ -498,6 +521,17 @@ footer .prava {
     line-height: 1.2;
 }
 
+#welcome a.button {
+    display: inline-block;
+    background-color: var(--sekundarna-farba);
+    padding: .75rem 1.5rem;
+    text-decoration: none;
+    border-radius: var(--zaoblenie);
+    text-transform: uppercase;
+    color: var(--tercialna-farba);
+    margin-top: 2rem;
+}
+
 #tabulka .container {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -529,6 +563,10 @@ footer .prava {
     text-align: center;
 }
 
+.show {
+    display: block !important;
+}
+
 /* INÉ VEĽKOSTI */
 
 @media (max-width: 1000px) {
@@ -540,6 +578,18 @@ footer .prava {
 @media (max-width: 768px) {
     #tabulka .container {
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+
+    #hambac {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+    }
+
+    header a.button {
+        display: none;
     }
 }
 
