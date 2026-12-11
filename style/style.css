@@ -469,10 +469,18 @@ footer .prava {
 }
 
 #welcome {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+/* #welcome {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
-}
+} */
 
 #welcome .zavreta-kniha {
     width: 100%;
@@ -511,7 +519,7 @@ footer .prava {
     justify-content: center;
     width: 100%;
     max-width: 350px;
-    margin-left: auto;
+    /* margin-left: auto; */
 }
 
 #welcome .text h2 {
@@ -561,6 +569,15 @@ footer .prava {
 .citat p {
     font-size: 2rem;
     text-align: center;
+    margin-top: 1.5rem;
+}
+
+.citat .pisane {
+    line-height: 5.5rem;
+}
+
+.md-break {
+    display: none;
 }
 
 .show {
@@ -590,6 +607,26 @@ footer .prava {
 
     header a.button {
         display: none;
+    
+    #welcome {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    #welcome .text {
+        text-align: center;
+    }
+    
+    #welcome .text h2 {
+        text-align: center;
+    }
+
+    #welcome .zavreta-kniha {
+        transform: scale(.8);
+    }
+
+    .md-break {
+        display: inline;
     }
 }
 
@@ -605,8 +642,7 @@ footer .prava {
 @keyframes blikanie {
     0% {opacity: 1; scale: 1;}
     50% {opacity: 1; scale: 1;}
-    100% {opacity: 0; scale: 2;}
-    
+    100% {opacity: 0; scale: 2;} 
 }
 
 /* UNIVERZÁLNE */
